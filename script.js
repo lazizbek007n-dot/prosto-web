@@ -1,16 +1,14 @@
-// Scroll paytida Navbar foni o'zgarishi
+// Skroll bo'lganda navbar soyasini o'zgartirish
 window.addEventListener('scroll', () => {
     const nav = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        nav.style.padding = '1rem 5%';
-        nav.style.boxShadow = '0 5px 20px rgba(0,0,0,0.05)';
+    if (window.scrollY > 20) {
+        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.08)';
     } else {
-        nav.style.padding = '2rem 5%';
         nav.style.boxShadow = 'none';
     }
 });
 
-// Elementlarni scroll paytida paydo bo'lishi (Fade-in effect)
+// Xizmatlar bloklarini sekin paydo bo'lishi (Fade-in)
 const observerOptions = {
     threshold: 0.1
 };
@@ -24,9 +22,18 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.grid-item').forEach(item => {
-    item.style.opacity = '0';
-    item.style.transform = 'translateY(30px)';
-    item.style.transition = 'all 0.8s ease-out';
-    observer.observe(item);
+document.querySelectorAll('.service-item, .info-block').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'all 0.6s ease-out';
+    observer.observe(el);
+});
+
+// Qidiruv tugmasiga klik qilish animatsiyasi
+const searchBtn = document.querySelector('.search-bar button');
+searchBtn.addEventListener('mousedown', () => {
+    searchBtn.style.transform = 'scale(0.95)';
+});
+searchBtn.addEventListener('mouseup', () => {
+    searchBtn.style.transform = 'scale(1)';
 });

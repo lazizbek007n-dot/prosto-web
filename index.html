@@ -1,47 +1,111 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="uz">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minimalist Portfolio</title>
-    <link rel="stylesheet" href="./style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Y-Eco System | Zamonaviy Platforma</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <nav class="navbar">
-        <div class="logo">STUDIO<b>.</b></div>
-        <ul class="nav-links">
-            <li><a href="#work">Ishlar</a></li>
-            <li><a href="#about">Biz haqimizda</a></li>
-            <li><a href="#contact">Aloqa</a></li>
-        </ul>
+        <div class="nav-container">
+            <div class="logo">Y-PLATFORM</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Xizmatlarni qidirish...">
+                <button>Topish</button>
+            </div>
+            <div class="user-menu">
+                <span>Kirish</span>
+                <div class="burger-menu">☰</div>
+            </div>
+        </div>
     </nav>
 
-    <header class="hero">
-        <h1 class="reveal-text">G'oyalarni raqamli haqiqatga aylantiramiz.</h1>
-        <p>Zamonaviy, tezkor va estetik jihatdan mukammal yechimlar.</p>
-        <div class="scroll-indicator"></div>
-    </header>
+    <main class="main-content">
+        <header class="hero-section">
+            <div class="hero-card main-banner" style="background-image: url('https://images.unsplash.com/photo-1451187530220-4e2ff78a7ea1?auto=format&fit=crop&w=1600&q=80')">
+                <div class="hero-overlay">
+                    <h1>Kelajakni bugun <br> boshlang</h1>
+                    <p>Yangi aqlli texnologiyalar ekotizimi bilan tanishing.</p>
+                    <button class="btn-main">Batafsil</button>
+                </div>
+            </div>
+            
+            <div class="side-cards">
+                <div class="hero-card mini" style="background-color: #ffdb4d;">
+                    <h3>Y-Taxi</h3>
+                    <p>Shahar bo'ylab qulaylik</p>
+                    <img src="https://cdn-icons-png.flaticon.com/512/3063/3063822.png" alt="taxi">
+                </div>
+                <div class="hero-card mini" style="background-color: #ff914d;">
+                    <h3>Y-Eats</h3>
+                    <p>Tezkor yetkazib berish</p>
+                </div>
+            </div>
+        </header>
 
-    <section id="work" class="grid-container">
-        <div class="grid-item tall" style="background-image: url('https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=80')">
-            <div class="overlay">Interior Design</div>
-        </div>
-        <div class="grid-item" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80')">
-            <div class="overlay">Tech Solutions</div>
-        </div>
-        <div class="grid-item" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80')">
-            <div class="overlay">Productivity</div>
-        </div>
-        <div class="grid-item wide" style="background-image: url('https://images.unsplash.com/photo-1449247704656-1a6911b77ce9?auto=format&fit=crop&w=800&q=80')">
-            <div class="overlay">Branding</div>
-        </div>
-    </section>
+        <section class="services-grid">
+            <div class="service-item large" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80')">
+                <div class="service-content">
+                    <h3>Xavfsizlik</h3>
+                    <p>Ma'lumotlaringiz ishonchli qo'llarda</p>
+                </div>
+            </div>
+            <div class="service-item" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80')">
+                <div class="service-content">
+                    <h3>Bulutli tizim</h3>
+                </div>
+            </div>
+            <div class="service-item" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80')">
+                <div class="service-content">
+                    <h3>Marketolog</h3>
+                </div>
+            </div>
+            <div class="service-item wide" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80')">
+                <div class="service-content">
+                    <h3>Dasturlash akademiyasi</h3>
+                    <p>Kelajak kasblarini biz bilan o'rganing</p>
+                </div>
+            </div>
+        </section>
 
-    <footer id="contact">
-        <h2>Biz bilan bog'laning</h2>
-        <p>hello@minimalstudio.uz</p>
+        <section class="info-block">
+            <div class="text-side">
+                <h2>Hamma narsa bir joyda</h2>
+                <p>Bizning ekotizim orqali siz kundalik vazifalaringizni birgina ilova orqali hal qila olasiz. Tezlik, sifat va qulaylik — bizning asosiy maqsadimiz.</p>
+                <div class="stats">
+                    <div class="stat"><b>10M+</b> <br> Foydalanuvchi</div>
+                    <div class="stat"><b>50+</b> <br> Hamkorlar</div>
+                </div>
+            </div>
+            <div class="image-side">
+                <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80" alt="tech">
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Kompaniya</h4>
+                <a href="#">Haqimizda</a>
+                <a href="#">Vakansiyalar</a>
+            </div>
+            <div class="footer-col">
+                <h4>Xizmatlar</h4>
+                <a href="#">Taxi</a>
+                <a href="#">Eats</a>
+                <a href="#">Maps</a>
+            </div>
+            <div class="footer-col">
+                <h4>Yordam</h4>
+                <a href="#">Qo'llab-quvvatlash</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Y-PLATFORM. Barcha huquqlar himoyalangan.</p>
     </footer>
 
     <script src="script.js"></script>
